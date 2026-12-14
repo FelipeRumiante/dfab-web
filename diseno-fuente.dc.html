@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>D’FAB, fábrica de alimentos para negocios</title>
+<meta name="description" content="Gohan, ensaladas, sándwiches y pastelería para cafeterías, retail y empresas en Santiago.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F6FB}
+a{color:#0B1F3A}a:hover{color:#24388E}
+[id]{scroll-margin-top:100px}
+@keyframes dfabMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.dfab-track{animation:dfabMarquee 28s linear infinite}
+.dfab-track:hover{animation-play-state:paused}
+.dfab-still{animation:none}
+.dfab-card{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.dfab-card:hover{transform:translateY(-8px)}
+.dfab-btn{transition:transform .2s ease}
+.dfab-btn:hover{transform:scale(1.03)}
+.dfab-btn:active,.dfab-pill:active{transform:scale(.97)}
+.dfab-faq summary{cursor:pointer;list-style:none}
+.dfab-faq summary::-webkit-details-marker{display:none}
+.dfab-faq[open] .dfab-plus{transform:rotate(45deg)}
+.dfab-plus{transition:transform .2s ease;display:inline-block}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+header nav a{transition:background .15s ease}
+header nav a:hover{background:#E3E7F6;color:#0B1F3A}
+.dfab-pill[aria-pressed="false"]:hover{background:#E3E7F6!important}
+.dfab-faq summary:hover{color:#24388E}
+.dfab-field{transition:border-color .15s ease, background .15s ease}
+.dfab-field:hover{border-color:#24388E!important}
+.dfab-field:focus{border-color:#24388E!important;background:#FFFFFF!important}
+.dfab-field::placeholder{color:#6B7891}
+.dfab-foot a{display:inline-block;padding:4px 0}
+.dfab-num{font-variant-numeric:tabular-nums}
+.dfab-row{display:grid;grid-template-columns:72px minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+.dfab-row-head{display:grid;grid-template-columns:72px minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px}
+html,body{overflow-x:clip}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (max-width: 760px){
+  .dfab-sticker{display:none!important}
+  header nav{display:none!important}
+  .dfab-chips{flex-wrap:nowrap!important;overflow-x:auto;margin:0 -20px;padding:4px 20px 8px!important;scrollbar-width:none}
+  .dfab-chips button{flex:0 0 auto}
+  .dfab-row{grid-template-columns:64px minmax(0,1fr);gap:6px 16px;align-items:start}
+  .dfab-row-head{display:none}
+  .dfab-row .dfab-meta{grid-column:2}
+  .dfab-polaroid{width:150px!important;left:-8px!important;bottom:-28px!important}
+}
+@media (prefers-reduced-motion: reduce){.dfab-track{animation:none}.dfab-card,.dfab-btn,.dfab-plus{transition:none}}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B1F3A; background: {{pal.bg}}; min-width: 0; overflow-x: clip">
+
+  <header style="position: sticky; top: 0; z-index: 20; padding: 14px 20px">
+    <div style="max-width: 1320px; margin: 0 auto; background: rgba(255,255,255,0.94); border: 2px solid #0B1F3A; border-radius: 999px; box-shadow: 0 10px 30px -18px rgba(11,31,58,0.45); padding: 10px 12px 10px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+      <a href="#inicio" style="display: inline-flex; align-items: center; min-height: 44px"><img src="/_blob/688675e504f9d62ec378e4daad959fee" alt="D’FAB, inicio" style="height: 40px; width: auto; display: block"></a>
+      <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 15px; font-weight: 600">
+        <a href="#nosotros" style="text-decoration: none; padding: 10px 14px; border-radius: 999px">Quiénes somos</a>
+        <a href="#que-vendes" style="text-decoration: none; padding: 10px 14px; border-radius: 999px">Para tu negocio</a>
+        <a href="#catalogo" style="text-decoration: none; padding: 10px 14px; border-radius: 999px">Catálogo</a>
+        <a href="#fabrica" style="text-decoration: none; padding: 10px 14px; border-radius: 999px">La fábrica</a>
+        <a href="#pedir" style="text-decoration: none; padding: 10px 14px; border-radius: 999px">Cómo pedir</a>
+      </nav>
+      <a href="#probemos" class="dfab-btn" style="background: {{pal.a1}}; color: #0B1F3A; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 999px; border: 2px solid #0B1F3A; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Cotizar</a>
+    </div>
+  </header>
+
+  <section id="inicio" style="padding: 8px 20px 0">
+    <div style="max-width: 1320px; margin: 0 auto; position: relative; border-radius: 32px; overflow: hidden; background: #0B1F3A; min-height: min(720px, 86vh); display: flex; align-items: flex-end">
+      <sc-if value="{{motion}}" hint-placeholder-val="{{ true }}"><video src="/_blob/08cb81cfe0692f7f8e1e42bf3aad182d" poster="/_blob/ec88fff475f0c6de5d51859417186ad6" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video></sc-if><sc-if value="{{still}}" hint-placeholder-val="{{ false }}"><img src="/_blob/ec88fff475f0c6de5d51859417186ad6" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,31,58,0.2) 0%, rgba(11,31,58,0.35) 40%, rgba(11,31,58,0.92) 100%)"></div>
+
+      <div class="dfab-sticker" style="position: absolute; top: 48px; right: 48px; width: 168px; height: 168px; border-radius: 50%; background: {{pal.a1}}; color: #0B1F3A; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 15px; line-height: 1.25; padding: 20px; box-sizing: border-box; border: 2px solid #0B1F3A; transform: rotate(-6deg)">Sin colorantes ni saborizantes artificiales</div>
+
+      <div style="position: relative; width: 100%; padding: 0 clamp(24px, 4vw, 48px) clamp(32px, 5vw, 56px); box-sizing: border-box; display: flex; flex-direction: column; gap: 28px; color: #FFFFFF">
+        <h1 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(48px, 9vw, 148px); line-height: 0.9; letter-spacing: -0.04em; text-transform: uppercase; overflow-wrap: break-word; min-width: 0">Comida que<br>se vende sola.</h1>
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+          <p style="margin: 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; max-width: 46ch; color: #E3E9F2">Gohan, sándwiches, ensaladas y pastelería de cocineros, listos para tu negocio.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px">
+            <a href="#probemos" class="dfab-btn" style="background: {{pal.a1}}; color: #0B1F3A; text-decoration: none; font-weight: 700; font-size: 18px; padding: 18px 30px; border-radius: 999px; min-height: 56px; box-sizing: border-box; display: inline-flex; align-items: center">Cotizar</a>
+            <a href="#que-vendes" class="dfab-btn" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px; padding: 18px 30px; border-radius: 999px; border: 2px solid #FFFFFF; min-height: 56px; box-sizing: border-box; display: inline-flex; align-items: center">Ver soluciones</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Líneas de producto" style="margin-top: 28px; background: {{pal.a2}}; color: #FFFFFF; border-top: 2px solid #0B1F3A; border-bottom: 2px solid #0B1F3A; overflow: hidden; transform: rotate(-1.2deg); width: 104%; margin-left: -2%">
+    <div class="{{trackClass}}" style="display: flex; width: max-content; gap: 0; padding: 18px 0">
+      <sc-for list="{{ticker}}" as="t" hint-placeholder-count="16">
+        <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: 40px; text-transform: uppercase; letter-spacing: -0.01em; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 28px">{{t}}<svg width="28" height="28" viewBox="0 0 24 24" fill="{{pal.a1}}" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"></path></svg></span>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="clientes" aria-labelledby="clientes-t" style="max-width: 1320px; margin: 0 auto; padding: clamp(80px, 10vw, 128px) 20px 0; display: flex; flex-direction: column; gap: 28px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+      <h2 id="clientes-t" style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(28px, 3.4vw, 48px); line-height: 1; letter-spacing: -0.02em; text-transform: uppercase">Ya están en vitrinas como estas</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.5; max-width: 44ch; color: #3B4B63">En supermercados, tiendas de conveniencia, estaciones de servicio y cafeterías.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 40%), 1fr)); gap: 12px">
+      <sc-for list="{{clients}}" as="k" hint-placeholder-count="12">
+        <div style="background: #FFFFFF; border: 1.5px solid #DDE2F4; border-radius: 16px; height: 100px; padding: 18px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">
+          <img src="{{k.logo}}" alt="{{k.name}}" style="max-width: 100%; max-height: 62px; object-fit: contain; display: block">
+        </div>
+      </sc-for>
+      <div style="border: 1.5px dashed #0B1F3A; border-radius: 16px; height: 100px; padding: 18px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 17px">Y muchos más</div>
+    </div>
+  </section>
+
+  <section id="nosotros" style="max-width: 1320px; margin: 0 auto; padding: clamp(80px, 10vw, 128px) 20px 0; display: flex; flex-direction: column; gap: 56px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 24px 48px; align-items: end">
+      <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; font-size: clamp(36px, 5vw, 76px); overflow-wrap: break-word; min-width: 0">Una fábrica hecha por cocineros.</h2>
+      <div style="display: flex; flex-direction: column; gap: 16px; max-width: 60ch">
+        <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3B4B63">D’FAB nació a fines de 2015 para llevar comida de alto nivel a más lugares. Hoy somos una planta de alimentos en Santiago que desarrolla, produce y despacha productos listos para vender.</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3B4B63">Todo es de elaboración propia, con ingredientes naturales y recetas tradicionales, sin colorantes ni saborizantes artificiales.</p>
+      </div>
+    </div>
+    <ol aria-label="Cómo trabajamos" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px">
+      <sc-for list="{{process}}" as="s" hint-placeholder-count="4">
+        <li style="border-top: 2px solid #0B1F3A; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+          <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: 26px; line-height: 1.05; color: {{pal.a2}}">{{s.t}}</span>
+          <span style="font-size: 17px; line-height: 1.5; color: #3B4B63">{{s.d}}</span>
+        </li>
+      </sc-for>
+    </ol>
+  </section>
+
+  <section id="que-vendes" style="max-width: 1320px; margin: 0 auto; padding: clamp(80px, 10vw, 128px) 20px 0; display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+      <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(36px, 6vw, 88px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; overflow-wrap: break-word; min-width: 0">Hecho para tu negocio</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5; max-width: 40ch; color: #3B4B63">Elige tu canal y te mostramos lo que más te sirve.</p>
+    </div>
+    <div role="group" aria-label="Tipo de negocio" class="dfab-chips" style="display: flex; flex-wrap: wrap; gap: 10px">
+      <sc-for list="{{channels}}" as="c" hint-placeholder-count="7">
+        <button type="button" class="dfab-pill" onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" style="background: {{c.bg}}; color: {{c.fg}}; border: 2px solid #0B1F3A; border-radius: 999px; padding: 12px 20px; font: inherit; font-weight: 700; font-size: 16px; min-height: 48px; cursor: pointer; white-space: nowrap">{{c.name}}</button>
+      </sc-for>
+    </div>
+    <div style="background: #0B1F3A; color: #FFFFFF; border-radius: 32px; padding: clamp(24px, 5vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 22px; min-width: 0">
+        <h3 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(30px, 3.6vw, 52px); line-height: 1; letter-spacing: -0.02em; overflow-wrap: break-word">{{current.headline}}</h3>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D3DCEA">{{current.body}}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px">
+          <sc-for list="{{current.products}}" as="p" hint-placeholder-count="3">
+            <span style="border: 1px solid rgba(255,255,255,0.4); border-radius: 999px; padding: 7px 14px; font-size: 15px; font-weight: 600">{{p}}</span>
+          </sc-for>
+        </div>
+        <a href="#probemos" class="dfab-btn" style="align-self: flex-start; background: {{pal.a1}}; color: #0B1F3A; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 26px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Cotizar</a>
+      </div>
+      <div style="aspect-ratio: 4 / 5; max-height: 560px; border-radius: 24px; background: #13294A; overflow: hidden; position: relative; justify-self: center; width: 100%; max-width: 448px">
+        <sc-if value="{{motion}}" hint-placeholder-val="{{ true }}"><video src="{{current.video}}" poster="{{current.poster}}" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video></sc-if><sc-if value="{{still}}" hint-placeholder-val="{{ false }}"><img src="{{current.poster}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+      </div>
+    </div>
+  </section>
+
+  <section id="productos" style="padding: clamp(80px, 10vw, 128px) 0 0">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 0 20px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+      <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(36px, 6vw, 88px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; overflow-wrap: break-word; min-width: 0">Lo que sale de la planta</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5; max-width: 40ch; color: #3B4B63">Nuestras líneas principales, hechas con recetas de cocina y listas para vender.</p>
+    </div>
+    <div style="display: flex; gap: 20px; overflow-x: auto; padding: 16px 20px 24px; scroll-snap-type: x mandatory; max-width: 1360px; margin: 0 auto">
+      <sc-for list="{{lines}}" as="l" hint-placeholder-count="6">
+        <a href="#probemos" class="dfab-card" style="flex: 0 0 min(300px, 78vw); height: 540px; scroll-snap-align: start; border: 2px solid #0B1F3A; border-radius: 28px; padding: 22px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; text-decoration: none; background: {{l.bg}}; color: {{l.fg}}">
+          <div style="flex-grow: 1; border-radius: 20px; overflow: hidden; position: relative; background: #0B1F3A"><sc-if value="{{motion}}" hint-placeholder-val="{{ true }}"><video src="{{l.video}}" poster="{{l.poster}}" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video></sc-if><sc-if value="{{still}}" hint-placeholder-val="{{ false }}"><img src="{{l.poster}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if></div>
+          <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: 32px; line-height: 1; letter-spacing: -0.02em">{{l.name}}</span>
+          <span style="font-size: 15px; font-weight: 600">{{l.tag}}</span>
+        </a>
+      </sc-for>
+    </div>
+
+    <div id="catalogo" style="max-width: 1320px; margin: 0 auto; padding: clamp(56px, 7vw, 88px) 20px 0; display: flex; flex-direction: column; gap: 28px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+        <h3 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1; letter-spacing: -0.02em">Todo el catálogo</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.5; max-width: 48ch; color: #3B4B63">Ready to go refrigerado para tu vitrina, congelado de larga duración para tu bodega, y varias líneas en ambos formatos.</p>
+      </div>
+      <div role="table" aria-label="Catálogo de productos">
+        <div class="dfab-row-head" role="row" style="padding: 0 0 12px; font-size: 14px; font-weight: 600; color: #3B4B63">
+          <span role="columnheader" style="grid-column: 1 / 3">Producto</span>
+          <span role="columnheader">Formato</span>
+          <span role="columnheader">Duración</span>
+        </div>
+        <sc-for list="{{catalog}}" as="c" hint-placeholder-count="8">
+          <div class="dfab-row" role="row" style="border-top: 2px solid #0B1F3A; padding: 16px 0">
+            <img src="{{c.img}}" alt="" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; display: block">
+            <div role="cell" style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+              <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: 21px; line-height: 1.1">{{c.name}}</span>
+              <span style="font-size: 15px; line-height: 1.45; color: #3B4B63">{{c.desc}}</span>
+            </div>
+            <span role="cell" class="dfab-meta" style="font-size: 15px; font-weight: 700; color: {{pal.a2}}">{{c.group}}</span>
+            <span role="cell" class="dfab-meta" style="font-size: 15px; font-weight: 600">{{c.keep}}</span>
+          </div>
+        </sc-for>
+        <div style="border-top: 2px solid #0B1F3A"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fabrica" style="max-width: 1320px; margin: 0 auto; padding: clamp(80px, 10vw, 128px) 20px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 64px 48px; align-items: center">
+    <div style="position: relative">
+      <div style="aspect-ratio: 4 / 5; border-radius: 32px; background: #0B1F3A; overflow: hidden; position: relative">
+        <sc-if value="{{motion}}" hint-placeholder-val="{{ true }}"><video src="/_blob/a7bca52e678a59fc59dadc994d9547c1" poster="/_blob/55e562a6920e5a02e7998310082939de" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video></sc-if><sc-if value="{{still}}" hint-placeholder-val="{{ false }}"><img src="/_blob/55e562a6920e5a02e7998310082939de" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+      </div>
+      <figure class="dfab-polaroid" style="position: absolute; left: -16px; bottom: -40px; margin: 0; width: 220px; background: #FFFFFF; border: 2px solid #0B1F3A; border-radius: 20px; padding: 10px 10px 14px; box-sizing: border-box; transform: rotate(-3deg); box-shadow: 0 18px 40px -18px rgba(11,31,58,0.6)">
+        <img src="/_blob/10cd47a967b1a4d18354bb238e2a15ac" alt="Chef Tomás Carey, socio fundador de D’FAB" style="width: 100%; aspect-ratio: 359 / 422; object-fit: cover; border-radius: 12px; display: block">
+        <figcaption style="margin-top: 10px; font-weight: 700; font-size: 15px; line-height: 1.3; color: #0B1F3A">Chef Tomás Carey<br><span style="font-weight: 500; color: #3B4B63">Socio fundador</span></figcaption>
+      </figure>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
+      <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(36px, 5vw, 76px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; overflow-wrap: break-word">Cocina de verdad, a escala.</h2>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #3B4B63">Tomás lidera la cocina: cada receta nace en su mesa y pasa a planta con procesos certificados HACCP, para que llegue igual a cada local.</p>
+      <p style="margin: 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 30px; line-height: 1.3">“Lo que no serviríamos en nuestra propia mesa, no sale de la planta.”</p>
+      <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px">
+        <li style="border-top: 1.5px solid #0B1F3A; padding: 12px 0; font-weight: 700; font-size: 16px">Planta de 600 m²</li>
+        <li style="border-top: 1.5px solid #0B1F3A; padding: 12px 0; font-weight: 700; font-size: 16px">Certificación HACCP</li>
+        <li style="border-top: 1.5px solid #0B1F3A; padding: 12px 0; font-weight: 700; font-size: 16px">Despacho en la RM y la V Región</li>
+        <li style="border-top: 1.5px solid #0B1F3A; padding: 12px 0; font-weight: 700; font-size: 16px">Elaboración propia desde 2015</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="marca-propia" style="padding: calc(clamp(80px, 10vw, 128px) + 24px) 20px 0">
+    <div style="max-width: 1320px; margin: 0 auto; background: {{pal.a2}}; color: #FFFFFF; border-radius: 32px; padding: clamp(36px, 6vw, 72px) clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(36px, 6vw, 88px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; max-width: 12ch; overflow-wrap: break-word">Tu marca. Nuestra cocina.</h2>
+        <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 42ch; color: {{pal.a2soft}}">Para supermercados, cadenas y distribuidores con volumen: desarrollamos el producto que tu cliente busca y lo producimos con tu marca.</p>
+      </div>
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 32px">
+        <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+          <li style="border-top: 2px solid rgba(255,255,255,0.6); padding-top: 18px; display: flex; flex-direction: column; gap: 10px">
+            <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: 44px; line-height: 1; color: {{pal.a2soft}}">{{s.n}}</span>
+            <span style="font-weight: 700; font-size: 21px">{{s.t}}</span>
+            <span style="font-size: 16px; line-height: 1.5; color: {{pal.a2soft}}">{{s.d}}</span>
+          </li>
+        </sc-for>
+      </ol>
+      <a href="#probemos" class="dfab-btn" style="align-self: flex-start; background: {{pal.a1}}; color: #0B1F3A; border: 2px solid #0B1F3A; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Hablemos de tu marca</a>
+    </div>
+  </section>
+
+  <section id="pedir" style="max-width: 1320px; margin: 0 auto; padding: clamp(80px, 10vw, 128px) 20px 0; display: flex; flex-direction: column; gap: 48px">
+    <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(36px, 6vw, 88px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase">Pedir es fácil</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 32px">
+      <div style="border-top: 2px solid #0B1F3A; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 15px; font-weight: 600; color: #3B4B63">Pedido mínimo</span>
+        <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: clamp(28px, 3vw, 38px); line-height: 1.1" class="dfab-num">$80.000 + IVA</span>
+      </div>
+      <div style="border-top: 2px solid #0B1F3A; padding-top: 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0">
+        <span style="font-size: 15px; font-weight: 600; color: #3B4B63">Escribe antes de las 14:00 a</span>
+        <a href="mailto:pedidos@dfab.cl" style="font-family: 'Archivo Black', Inter, sans-serif; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.1; overflow-wrap: anywhere">pedidos@dfab.cl</a>
+      </div>
+      <div style="border-top: 2px solid #0B1F3A; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+        <span style="font-size: 15px; font-weight: 600; color: #3B4B63">Pago</span>
+        <span style="font-family: 'Archivo Black', Inter, sans-serif; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.1">Contado, luego crédito</span>
+        <span style="font-size: 15px; line-height: 1.5; color: #3B4B63">Las 3 primeras facturas al contado. Después evaluamos crédito a 7 días.</span>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px 48px; align-items: start">
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <h3 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.05">Cuándo llega tu pedido</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3B4B63; max-width: 44ch">Despachamos en la Región Metropolitana y la V Región, para pedidos hechos antes de las 14:00.</p>
+      </div>
+      <table style="width: 100%; border-collapse: collapse; font-size: 18px">
+        <thead>
+          <tr>
+            <th scope="col" style="text-align: left; font-size: 14px; font-weight: 600; color: #3B4B63; padding: 0 0 10px">Si pides el</th>
+            <th scope="col" style="text-align: left; font-size: 14px; font-weight: 600; color: #3B4B63; padding: 0 0 10px">Recibes el</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="border-top: 2px solid #0B1F3A; padding: 14px 0; font-weight: 700">Lunes</td><td style="border-top: 2px solid #0B1F3A; padding: 14px 0; font-weight: 700">Miércoles</td></tr>
+          <tr><td style="border-top: 2px solid #0B1F3A; padding: 14px 0; font-weight: 700">Miércoles</td><td style="border-top: 2px solid #0B1F3A; padding: 14px 0; font-weight: 700">Viernes</td></tr>
+          <tr><td style="border-top: 2px solid #0B1F3A; border-bottom: 2px solid #0B1F3A; padding: 14px 0; font-weight: 700">Jueves</td><td style="border-top: 2px solid #0B1F3A; border-bottom: 2px solid #0B1F3A; padding: 14px 0; font-weight: 700">Lunes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="preguntas" style="max-width: 1320px; margin: 0 auto; padding: clamp(80px, 10vw, 128px) 20px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px">
+    <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(36px, 5vw, 76px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; overflow-wrap: break-word; min-width: 0">Lo que nos preguntan</h2>
+    <div style="display: flex; flex-direction: column; border-bottom: 2px solid #0B1F3A">
+      <sc-for list="{{faqs}}" as="f" hint-placeholder-count="6">
+        <details class="dfab-faq" style="border-top: 2px solid #0B1F3A; padding: 20px 0">
+          <summary style="font-weight: 700; font-size: 19px; display: flex; justify-content: space-between; gap: 16px; min-height: 28px">{{f.q}}<span class="dfab-plus" aria-hidden="true" style="color: {{pal.a2}}; font-size: 26px; line-height: 1">+</span></summary>
+          <p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #3B4B63; max-width: 60ch">{{f.a}}</p>
+        </details>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="probemos" style="padding: clamp(80px, 10vw, 128px) 20px 0">
+    <div style="max-width: 1320px; margin: 0 auto; background: #FFFFFF; border: 2px solid #0B1F3A; border-radius: 32px; padding: clamp(32px, 5vw, 64px) clamp(20px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 40px 48px">
+      <div style="display: flex; flex-direction: column; gap: 20px; min-width: 0">
+        <h2 style="margin: 0; font-family: 'Archivo Black', Inter, sans-serif; font-weight: 400; font-size: clamp(34px, 5vw, 72px); line-height: 0.95; letter-spacing: -0.03em; text-transform: uppercase; overflow-wrap: break-word; min-width: 0">Conversemos</h2>
+        <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 40ch">Cuéntanos qué vendes y te enviamos una propuesta para tu negocio.</p>
+        <a href="mailto:fcarey@dfab.cl" class="dfab-btn" style="align-self: flex-start; background: transparent; color: #0B1F3A; border: 2px solid #0B1F3A; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 26px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Escríbenos un correo</a>
+      </div>
+      <form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 14px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Nombre<input class="dfab-field" type="text" autocomplete="name" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 16px; border: 2px solid #0B1F3A; border-radius: 14px; min-height: 50px; box-sizing: border-box; background: {{pal.bg}}"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Empresa<input class="dfab-field" type="text" autocomplete="organization" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 16px; border: 2px solid #0B1F3A; border-radius: 14px; min-height: 50px; box-sizing: border-box; background: {{pal.bg}}"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Correo o teléfono<input class="dfab-field" type="text" autocomplete="email" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 16px; border: 2px solid #0B1F3A; border-radius: 14px; min-height: 50px; box-sizing: border-box; background: {{pal.bg}}"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Tipo de negocio
+          <select class="dfab-field" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 16px; border: 2px solid #0B1F3A; border-radius: 14px; min-height: 50px; background: {{pal.bg}}">
+            <option>Cafetería</option>
+            <option>Supermercado o retail</option>
+            <option>Cadena</option>
+            <option>Restaurante u hotel</option>
+            <option>Banquetera o eventos</option>
+            <option>Almacén o distribuidor</option>
+            <option>Empresa o casino</option>
+            <option>Desarrollo de marca propia</option>
+          </select>
+        </label>
+        <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">¿Qué productos te interesan?<textarea class="dfab-field" rows="3" placeholder="Ej.: gohan y ensaladas para 2 locales, unas 40 unidades al día" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 16px; border: 2px solid #0B1F3A; border-radius: 14px; resize: vertical; background: {{pal.bg}}"></textarea></label>
+        <button type="button" class="dfab-btn" style="grid-column: 1 / -1; justify-self: start; background: {{pal.a1}}; color: #0B1F3A; border: 2px solid #0B1F3A; font: inherit; font-weight: 700; font-size: 18px; padding: 16px 32px; border-radius: 999px; min-height: 56px; cursor: pointer">Enviar solicitud</button>
+        <p id="form-note" role="status" hidden style="grid-column: 1 / -1; margin: 0; font-size: 16px; line-height: 1.5; color: #3B4B63">El formulario estará activo en la versión final. Mientras tanto, escríbenos a <a href="mailto:fcarey@dfab.cl">fcarey@dfab.cl</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="dfab-foot" style="padding: clamp(80px, 10vw, 128px) 20px 40px">
+    <div style="max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 32px; align-items: start">
+        <img src="/_blob/688675e504f9d62ec378e4daad959fee" alt="D’FAB" style="height: clamp(64px, 7vw, 104px); width: auto; display: block">
+        <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5">
+          <span style="font-weight: 700">Pedidos</span>
+          <a href="mailto:pedidos@dfab.cl">pedidos@dfab.cl</a>
+          <span style="color: #3B4B63">Antes de las 14:00 para el siguiente despacho</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5">
+          <span style="font-weight: 700">Ventas</span>
+          <a href="mailto:fcarey@dfab.cl">fcarey@dfab.cl</a>
+          <a href="https://www.instagram.com/dfabfactory/">Instagram @dfabfactory</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5">
+          <span style="font-weight: 700">Planta</span>
+          <span style="color: #3B4B63">Santiago, Chile</span>
+          <span style="color: #3B4B63">Certificación HACCP</span>
+          <span style="color: #3B4B63">Despacho en la RM y la V Región</span>
+        </div>
+      </div>
+      <div style="border-top: 1.5px solid #0B1F3A; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #3B4B63">
+        <span>© 2026 D’FAB Food Factory</span>
+        <a href="#inicio" style="color: #3B4B63">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"palette":{"editor":"enum","options":["Marca DFAB","Horno","Azul DFAB","Vibrante"],"default":"Marca DFAB"},"$preview":{"width":1440,"height":8800}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { active: 0, motion: true };
+  }
+  componentDidMount() {
+    try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) this.setState({ motion: false }); } catch (e) {}
+  }
+  renderVals() {
+    const data = [
+      { name: 'Cafeterías', headline: 'Vitrina llena sin cocina propia.', body: 'Gohan, ensaladas y sándwiches listos para vitrina, más pastelería congelada que regeneras en minutos. Tu equipo atiende; nosotros cocinamos.', products: ['Gohan', 'Ensaladas', 'Sándwiches', 'Pastelería'], video: '/_blob/fd4f4f65b8f22464030ea0d4c204b9e4', poster: '/_blob/d89d813bc6622a4b4f2bd845a8753c30' },
+      { name: 'Supermercados', headline: 'Producto de cocina, listo para góndola.', body: 'Ya estamos en Jumbo y Tottus con American Taste Burger. Recetas de chef en formato congelado para retail y, si buscas algo exclusivo, lo desarrollamos con tu marca.', products: ['Platos listos', 'Mini sándwich', 'Marcas blancas'], video: '/_blob/0889918f80aab765237e0ce9818ade8d', poster: '/_blob/d4c48643787130a4fd729953d6018a3a' },
+      { name: 'Cadenas', headline: 'El mismo sabor en cada local.', body: 'Recetas estandarizadas y producidas en planta, para que tu oferta sea igual en todas tus sucursales.', products: ['Gohan', 'Sándwiches', 'Pastelería', 'Marcas blancas'], video: '/_blob/a7bca52e678a59fc59dadc994d9547c1', poster: '/_blob/55e562a6920e5a02e7998310082939de' },
+      { name: 'Restaurantes y hoteles', headline: 'Horas de cocina, resueltas.', body: 'Masa de pizza fermentada, pastelería y platos listos que llegan congelados, para que tu equipo se concentre en el servicio.', products: ['Masa de pizza', 'Pastelería', 'Platos listos'], video: '/_blob/c1eaf8fbeac907cf98918d58d149848a', poster: '/_blob/326e21d1a47911f485a427df0fc9cde1' },
+      { name: 'Banqueteras', headline: 'Bandejas que se vacían solas.', body: 'Formatos mini para cócteles y eventos, del tamaño que necesites.', products: ['Mini sándwich', 'Pastelería'], video: '/_blob/238008e5a3b2c7c17e22f090422d2e46', poster: '/_blob/b3543db2917ffbb9634d09d0cda182b2' },
+      { name: 'Almacenes y distribuidores', headline: 'Surtido que rota.', body: 'Producto congelado que tus clientes reconocen, con un pedido mínimo accesible.', products: ['Mini sándwich', 'Sándwiches', 'Platos listos'], video: '/_blob/8bdb08d7572780c57cc0ceb05dac8c20', poster: '/_blob/6db4dc495a14006527b2079213a9a087' },
+      { name: 'Empresas', headline: 'Desayunos, almuerzos y coffee breaks.', body: 'Reuniones, desayunos y celebraciones de tu empresa, resueltos con producto de cocina.', products: ['Gohan', 'Ensaladas', 'Mini sándwich', 'Pastelería'], video: '/_blob/9585a500c60ee0390c904d6a4f407090', poster: '/_blob/6ab8c48610da172d2e7d61ecf4141cac' }
+    ];
+    const active = this.state.active;
+    const channels = data.map((c, i) => ({
+      name: c.name,
+      pressed: i === active ? 'true' : 'false',
+      pick: () => this.setState({ active: i }),
+      bg: i === active ? '#0B1F3A' : '#FFFFFF',
+      fg: i === active ? '#FFFFFF' : '#0B1F3A'
+    }));
+    const palettes = {
+      'Marca DFAB': { a1: '#EFB0CF', a2: '#24388E', bg: '#F5F6FB', a2soft: '#E3E7F6', cards: [['#24388E','#FFFFFF'],['#DDE2F4','#0B1F3A'],['#0B1F3A','#FFFFFF'],['#FFFFFF','#0B1F3A']] },
+      'Horno': { a1: '#E9B949', a2: '#A94F1D', bg: '#F6F0E4', a2soft: '#F8E7DA', cards: [['#A94F1D','#FFFFFF'],['#E7D8BF','#0B1F3A'],['#0B1F3A','#FFFFFF'],['#FFFFFF','#0B1F3A']] },
+      'Azul DFAB': { a1: '#9CC3F0', a2: '#1E4FA3', bg: '#F3F6FB', a2soft: '#E3ECF9', cards: [['#1E4FA3','#FFFFFF'],['#DCE8F7','#0B1F3A'],['#0B1F3A','#FFFFFF'],['#FFFFFF','#0B1F3A']] },
+      'Vibrante': { a1: '#FFC629', a2: '#D9412A', bg: '#FBF6EC', a2soft: '#FFF1EC', cards: [['#D9412A','#FFFFFF'],['#BFD8F2','#0B1F3A'],['#0B1F3A','#FFFFFF'],['#FFFFFF','#0B1F3A']] }
+    };
+    const pal = palettes[this.props.palette] || palettes['Marca DFAB'];
+    const lines = [
+      { name: 'Gohan', tag: 'El más vendido, listo para vitrina', video: '/_blob/fd4f4f65b8f22464030ea0d4c204b9e4', poster: '/_blob/d89d813bc6622a4b4f2bd845a8753c30' },
+      { name: 'Mini sándwich', tag: 'Pan de papa, listo en microondas', video: '/_blob/238008e5a3b2c7c17e22f090422d2e46', poster: '/_blob/b3543db2917ffbb9634d09d0cda182b2' },
+      { name: 'Ensaladas', tag: 'Premium, clásicas y mini', video: '/_blob/006b8986380cbf18ebf4e27f536e6ec7', poster: '/_blob/163b8c12db4b0dc04e0549a43b8c8e1b' },
+      { name: 'Masa de pizza', tag: 'Fermentación artesanal, disponible en Jumbo', video: '/_blob/c1eaf8fbeac907cf98918d58d149848a', poster: '/_blob/326e21d1a47911f485a427df0fc9cde1' },
+      { name: 'Pastelería', tag: 'Porción individual, descongela y sirve', video: '/_blob/08623fe22ef647880315b31a561a0eda', poster: '/_blob/39a962c97ae3fbaa2467d1046db86f23' },
+      { name: 'Platos listos', tag: 'Japan Tasty Ramen, listo en minutos', video: '/_blob/0889918f80aab765237e0ce9818ade8d', poster: '/_blob/d4c48643787130a4fd729953d6018a3a' }
+    ].map((l, i) => ({ ...l, bg: pal.cards[i % pal.cards.length][0], fg: pal.cards[i % pal.cards.length][1] }));
+    const catalog = [
+      { group: 'Ready to go', name: 'Gohan', desc: 'El más vendido. Bowls de arroz con proteína y toppings, listos para llevar.', keep: 'Refrigerado, 4 días', img: '/_blob/7b4831651122ad85d91127f59b1b0d19' },
+      { group: 'Ready to go', name: 'Ensaladas', desc: 'Ensaladas frescas en formato individual, listas para vitrina.', keep: 'Refrigerado, 4 días', img: '/_blob/c99eb44bffcd48807be9e0a186af9359' },
+      { group: 'Ready to go o congelado', name: 'Sándwiches', desc: 'Sándwiches de cocina en formato individual.', keep: '4 días o 12 meses', img: '/_blob/da64032fa0d0a81d3ea3b7021001c995' },
+      { group: 'Ready to go o congelado', name: 'Mini sándwich', desc: 'Pan de papa con carne y cheddar, y mini croissant jamón queso. Listos en 3 minutos en microondas.', keep: '4 días o 12 meses', img: '/_blob/82a87cbb57f4d8bbbca21af0d01f4c6c' },
+      { group: 'Ready to go', name: 'Yoghurt con granola', desc: 'Yoghurt con granola en vaso individual.', keep: 'Refrigerado, 4 días', img: '/_blob/f1cb326febe248ecc63f530b33eec5a9' },
+      { group: 'Ready to go o congelado', name: 'Platos preparados', desc: 'Platos de cocina en porción individual, como nuestro Japan Tasty Ramen.', keep: '4 días o 12 meses', img: '/_blob/52e4654ec83943b8e67f3299c7449ca1' },
+      { group: 'Congelado', name: 'Quiches', desc: 'Quiches con recetas tradicionales.', keep: 'Congelado, 12 meses', img: '/_blob/ccb7824b07ad7126ce9d7e502954733c' },
+      { group: 'Congelado', name: 'Pastelería y bollería', desc: 'Brownies, bollería y pastelería de cocina.', keep: 'Congelado, 12 meses', img: '/_blob/a5e162137890e59b5096270db7784bbf' }
+    ];
+    const words = ['Gohan', 'Ensaladas', 'Mini sándwich', 'Masa de pizza', 'Pastelería', 'Platos listos', 'Japan Tasty Ramen', 'American Taste'];
+    const motion = this.state.motion;
+    return {
+      motion,
+      still: !motion,
+      trackClass: motion ? 'dfab-track' : 'dfab-track dfab-still',
+      pal,
+      process: [
+        { t: 'Desarrollamos', d: 'Creamos y ajustamos recetas para cada canal y punto de venta.' },
+        { t: 'Producimos', d: 'En planta propia, con certificación HACCP y trazabilidad de cada lote.' },
+        { t: 'Conservamos', d: 'Refrigerado para tu vitrina o congelado de larga duración para tu bodega.' },
+        { t: 'Despachamos', d: 'A la Región Metropolitana y la V Región, con la logística resuelta.' }
+      ],
+      faqs: [
+        { q: '¿Cuál es el pedido mínimo?', a: '$80.000 + IVA por pedido.' },
+        { q: '¿Cuándo llega mi pedido?', a: 'Si pides antes de las 14:00: el lunes recibes el miércoles, el miércoles recibes el viernes y el jueves recibes el lunes. Despachamos en la Región Metropolitana y la V Región.' },
+        { q: '¿Cómo se paga?', a: 'Las tres primeras facturas se pagan al contado. Después evaluamos crédito a 7 días.' },
+        { q: '¿Cuánto duran los productos?', a: 'Lo refrigerado dura 4 días y lo congelado 12 meses, así que no necesitas pedir todos los días. Sándwiches, mini sándwiches y platos preparados vienen en ambos formatos.' },
+        { q: '¿Pueden hacer un producto con mi marca?', a: 'Sí, para clientes con volumen. Desarrollamos la receta contigo y la producimos con tu marca.' },
+        { q: '¿Puedo probar antes de comprar?', a: 'Sí. Cuéntanos en el formulario qué productos te interesan y coordinamos muestras.' }
+      ],
+      channels,
+      current: data[active],
+      lines,
+      catalog,
+      clients: [{ name: 'Jumbo', logo: '/_blob/f8af8c4b941df1cca5b71338652c3e28' }, { name: 'Santa Isabel', logo: '/_blob/ba7b239ca93c6022438929e83af017ee' }, { name: 'Spid', logo: '/_blob/2aa37033eeee29c5db26a5df9193e260' }, { name: 'Lider', logo: '/_blob/0f335917c3b905409ceae7ae3b0af177' }, { name: 'Tottus', logo: '/_blob/dcff35e34b12a73bbe3677b5880b010a' }, { name: 'Oxxo', logo: '/_blob/d9f3565da54a04d627520aff6d16e27d' }, { name: 'Aramco', logo: '/_blob/93bfed2080f25ab7aa0b7449ae463346' }, { name: 'Aramark', logo: '/_blob/bf21e96434a8593da1eac4f600575e2d' }, { name: 'Kios Club', logo: '/_blob/3c7adea8cc708a342c015d255efd1906' }, { name: 'Fork', logo: '/_blob/f324a09e2b852b2d5dbe10ce9f9cbd9b' }, { name: 'Morpho', logo: '/_blob/b138bb291e1818c34462e6e5dd2e6799' }, { name: 'Caprioli', logo: '/_blob/5d426c0ef0c944b3a2f73f202faf9d7c' }],
+      ticker: words.concat(words),
+      steps: [
+        { n: '01', t: 'Nos cuentas', d: 'Tu cliente, tu canal, tu precio de venta y el margen que necesitas.' },
+        { n: '02', t: 'Cocinamos y probamos', d: 'El chef desarrolla recetas y las ajusta contigo hasta aprobar.' },
+        { n: '03', t: 'Lo dejamos listo', d: 'Receta estandarizada, costo, vida útil, formato y envase.' },
+        { n: '04', t: 'Sale con tu marca', d: 'Lo producimos en planta y lo despachamos listo para vender.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
