@@ -4,23 +4,28 @@ Sitio que reemplaza a www.dfab.cl (hoy una tienda Shopify para consumidor final,
 
 Responsable: Felipe Carey, director comercial de D’FAB. Escribe en español de Chile y le gusta que le hablen directo, sin preámbulos. Antes de recomendar algo, dale los pros y los contras. Nunca inventes cifras: si algo es un supuesto, márcalo como supuesto.
 
-## Estado actual del repositorio
+## Estructura del repositorio
 
-- `index.html`: el sitio completo, estático, generado desde el diseño. Los estilos van escritos dentro de cada elemento, con un bloque `<style>` en el `<head>`.
-- Archivos de media sueltos en la raíz, con nombres de hash (ver la tabla de abajo).
-- `diseno-fuente.dc.html`: la fuente del diseño original (formato de lienzo de Claude). Sirve como referencia de los datos y textos (canales, catálogo, preguntas frecuentes, clientes), que están en el `<script>` del final.
+```
+index.html              página completa (estática)
+css/styles.css          tokens de diseño (:root) y estilos globales
+js/main.js              videos diferidos, selector de canales y formulario
+assets/img/             logo, foto de Tomás y fotos del catálogo
+assets/video/           videos (.mp4) con su póster (.jpg) del mismo nombre
+assets/logos/           logos de clientes
+diseno-fuente.dc.html   fuente del diseño original en Claude (referencia de textos y datos)
+```
+
 - Se publica con GitHub Pages desde `main`: https://feliperumiante.github.io/dfab-web/
+- Los colores, fuentes, tamaños de título y el espacio entre secciones están como variables en `css/styles.css` (`--navy`, `--blue`, `--pink`, `--h2`, `--section-gap`, etc.). Los estilos de cada elemento siguen escritos en el HTML, pero usan esas variables.
+- Los videos se cargan y reproducen solo cuando están en pantalla, y respetan `prefers-reduced-motion`.
+- Formulario: por ahora abre el correo del visitante con la solicitud lista para fcarey@dfab.cl. Cuando se elija hosting o un servicio de formularios, reemplazar el bloque 4 de `js/main.js`.
 
-## Primer trabajo sugerido
+## Próximos trabajos
 
-Reestructurar en un proyecto ordenado manteniendo el diseño exactamente igual:
-1. Tokens de diseño (colores, tipografía, espaciados) en un solo lugar.
-2. Media en `/assets`, con nombres descriptivos (usa la tabla de abajo).
-3. Videos con carga diferida y póster. Respetar `prefers-reduced-motion`.
-4. Formulario conectado para que llegue a fcarey@dfab.cl. Hoy no envía nada: muestra un aviso.
-5. Mantener accesibilidad: foco visible, contraste y navegación por teclado.
-
-Decisión pendiente de Felipe: el hosting (GitHub Pages no envía formularios) y el traspaso del dominio dfab.cl.
+1. Pasar los estilos escritos en el HTML a clases en `css/styles.css`, manteniendo el diseño exactamente igual (compararlo con capturas antes y después).
+2. Decidir el hosting y el envío del formulario a fcarey@dfab.cl (GitHub Pages no envía formularios). Mostrarle a Felipe las opciones con pros, contras y costos antes de elegir.
+3. Traspasar el dominio dfab.cl cuando se elimine la tienda de Shopify.
 
 ## Público y objetivo
 
@@ -60,40 +65,3 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Confirmar que fcarey@dfab.cl va visible en el pie de página y que el nombre legal es "D’FAB Food Factory".
 - Respuesta automática al formulario (idea a futuro). La IA no debe cotizar precios ni comprometer nada.
 - Fotos y videos en mejor resolución (el video de planta original es de 960×540) y el logo en SVG.
-
-## Tabla de media
-
-| Archivo | Contenido |
-|---|---|
-| 688675e504.png | Logo D’FAB |
-| 08cb81cfe0.mp4 / ec88fff475.jpg | Video del inicio: preparación de gohan (y su póster) |
-| 9585a500c6.mp4 / 6ab8c48610.jpg | Horno y pastelería (panel Empresas) |
-| a7bca52e67.mp4 / 55e562a692.jpg | La fábrica: croissants |
-| fd4f4f65b8.mp4 / d89d813bc6.jpg | Gohan vertical |
-| 238008e5a3.mp4 / b3543db291.jpg | Mini sándwich |
-| 006b898638.mp4 / 163b8c12db.jpg | Ensaladas |
-| c1eaf8fbea.mp4 / 326e21d1a4.jpg | Masa de pizza |
-| 08623fe22e.mp4 / 39a962c97a.jpg | Brownie (pastelería) |
-| 0889918f80.mp4 / d4c4864378.jpg | Japan Tasty Ramen (platos listos) |
-| 8bdb08d757.mp4 / 6db4dc495a.jpg | Sándwich (panel Almacenes) |
-| 7b48316511.jpg | Catálogo: gohan |
-| c99eb44bff.jpg | Catálogo: ensaladas |
-| da64032fa0.jpg | Catálogo: sándwich |
-| 82a87cbb57.jpg | Catálogo: mini sándwich |
-| f1cb326feb.jpg | Catálogo: yoghurt con granola |
-| 52e4654ec8.jpg | Catálogo: platos preparados |
-| ccb7824b07.jpg | Catálogo: quiche |
-| a5e1621378.jpg | Catálogo: pastelería y bollería |
-| 10cd47a967.png | Foto del chef Tomás Carey |
-| f8af8c4b94.png | Logo Jumbo |
-| ba7b239ca9.png | Logo Santa Isabel |
-| 2aa37033ee.png | Logo Spid |
-| 0f335917c3.png | Logo Lider |
-| dcff35e34b.png | Logo Tottus |
-| d9f3565da5.png | Logo Oxxo |
-| 93bfed2080.png | Logo Aramco |
-| bf21e96434.png | Logo Aramark |
-| 3c7adea8cc.png | Logo Kios Club |
-| f324a09e2b.png | Logo Fork |
-| b138bb291e.png | Logo Morpho |
-| 5d426c0ef0.png | Logo Caprioli |
