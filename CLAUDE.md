@@ -17,13 +17,16 @@ diseno-fuente.dc.html   fuente del diseño original en Claude (referencia de tex
 ```
 
 - Se publica con GitHub Pages desde `main`: https://feliperumiante.github.io/dfab-web/
-- Los colores, fuentes, tamaños de título y el espacio entre secciones están como variables en `css/styles.css` (`--navy`, `--blue`, `--pink`, `--h2`, `--section-gap`, etc.). Los estilos de cada elemento siguen escritos en el HTML, pero usan esas variables.
+- Los colores, fuentes, tamaños de título y el espacio entre secciones están como variables en `css/styles.css` (`--navy`, `--blue`, `--pink`, `--h2`, `--section-gap`, etc.).
+- Todos los estilos viven en `css/styles.css`; `index.html` no tiene `style=""`. Las clases de cada elemento llevan el nombre de su sección (`hero-title`, `catalogo-row`, `faq-q`, `footer-col`…) y van al final del archivo, en el orden en que aparecen en la página. Las variantes comparten base: `prod-card` + `prod-card--blue/soft/navy/white`, y `pill` + `pill--on`.
+- Las clases que fijan el color de un enlace se escriben como `a.clase` para que `a:hover` no les cambie el color (así se comportaban cuando eran estilos en línea).
+- `js/main.js` sigue poniendo en línea el fondo y el color de los botones del selector de canales al hacer clic; es intencional.
 - Los videos se cargan y reproducen solo cuando están en pantalla, y respetan `prefers-reduced-motion`.
 - Formulario: por ahora abre el correo del visitante con la solicitud lista para fcarey@dfab.cl. Cuando se elija hosting o un servicio de formularios, reemplazar el bloque 4 de `js/main.js`.
 
 ## Próximos trabajos
 
-1. Pasar los estilos escritos en el HTML a clases en `css/styles.css`, manteniendo el diseño exactamente igual (compararlo con capturas antes y después).
+1. ~~Pasar los estilos escritos en el HTML a clases~~ (hecho el 15-12-2026; se comparó el estilo computado de los 476 elementos antes y después, en 5 anchos y en hover/active/focus: idéntico).
 2. Decidir el hosting y el envío del formulario a fcarey@dfab.cl (GitHub Pages no envía formularios). Mostrarle a Felipe las opciones con pros, contras y costos antes de elegir.
 3. Traspasar el dominio dfab.cl cuando se elimine la tienda de Shopify.
 
