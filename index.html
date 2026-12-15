@@ -33,7 +33,7 @@
         <a href="#que-vendes" class="header-nav-link">Para tu negocio</a>
         <a href="#catalogo" class="header-nav-link">Catálogo</a>
         <a href="#fabrica" class="header-nav-link">La fábrica</a>
-        <a href="#pedir" class="header-nav-link">Cómo pedir</a>
+        <a href="#como-empezar" class="header-nav-link">Cómo empezar</a>
       </nav>
       <a href="#probemos" class="dfab-btn btn-header">Cotizar</a>
     </div>
@@ -53,7 +53,7 @@
           <p class="hero-lead">Gohan, sándwiches, ensaladas y pastelería de cocineros, listos para tu negocio.</p>
           <div class="hero-actions">
             <a href="#probemos" class="dfab-btn btn-hero">Cotizar para mi negocio</a>
-            <a href="#que-vendes" class="dfab-btn btn-hero-ghost">Ver soluciones</a>
+            <a href="#que-vendes" class="dfab-btn btn-hero-ghost">Ver productos por tipo de negocio</a>
           </div>
         </div>
         <p class="hero-proof">Ya en vitrinas de <strong>Jumbo, Santa Isabel, Spid, Lider, Tottus y Oxxo</strong>.<span class="proof-mobile"> Sin colorantes ni saborizantes artificiales.</span></p>
@@ -164,10 +164,10 @@
 
   <section id="nosotros" class="nosotros">
     <div class="nosotros-intro">
-      <h2 class="nosotros-title">Una fábrica hecha por cocineros.</h2>
+      <h2 class="nosotros-title">Recetas de cocinero, producidas en planta.</h2>
       <div class="nosotros-text">
-        <p class="nosotros-p">D’FAB nació a fines de 2015 para llevar comida hecha por cocineros a más lugares. Hoy somos una planta de alimentos en Santiago que desarrolla, produce y despacha productos listos para vender.</p>
-        <p class="nosotros-p">Todo es de elaboración propia, con ingredientes naturales y recetas tradicionales, sin colorantes ni saborizantes artificiales.</p>
+        <p class="nosotros-p">Te llega la misma receta cada vez: la desarrolla un chef y la producimos en una planta propia con certificación HACCP, desde 2015.</p>
+        <p class="nosotros-p">Todo es de elaboración propia, con recetas tradicionales, sin colorantes ni saborizantes artificiales.</p>
       </div>
     </div>
   </section>
@@ -177,6 +177,17 @@
       <h2 class="title-xl">Hecho para tu negocio</h2>
       <p class="section-lead">Elige tu canal y te mostramos lo que más te sirve.</p>
     </div>
+    <label class="canal-select-label">¿Qué tipo de negocio tienes?
+      <select class="dfab-field canal-select" data-pick-select>
+        <option value="0">Cafeterías</option>
+        <option value="1">Supermercados</option>
+        <option value="2">Cadenas</option>
+        <option value="3">Restaurantes y hoteles</option>
+        <option value="4">Banqueteras</option>
+        <option value="5">Almacenes y distribuidores</option>
+        <option value="6">Empresas</option>
+      </select>
+    </label>
     <div role="group" aria-label="Tipo de negocio" class="dfab-chips canal-chips">
       
         <button type="button" class="dfab-pill pill pill--on" data-pick="0" aria-pressed="true">Cafeterías</button>
@@ -276,8 +287,8 @@
     </div>
   <div data-panel="4" hidden class="canal-panel">
       <div class="canal-copy">
-        <h3 class="canal-title">Bandejas que se vacían solas.</h3>
-        <p class="canal-text">Formatos mini para cócteles y eventos, del tamaño que necesites.</p>
+        <h3 class="canal-title">Formatos mini para cócteles y eventos.</h3>
+        <p class="canal-text">Mini sándwiches y pastelería en porción de cóctel.</p>
         <div class="tag-list">
           
             <span class="tag">Mini sándwich</span>
@@ -335,8 +346,8 @@
 
   <section id="productos" class="productos">
     <div class="productos-head">
-      <h2 class="title-xl">Lo que sale de la planta</h2>
-      <p class="section-lead">Nuestras líneas principales, hechas con recetas de cocina y listas para vender.</p>
+      <h2 class="title-xl">Lo que más se vende en vitrina</h2>
+      <p class="section-lead">Seis líneas listas para vender, refrigeradas para la vitrina o congeladas para la bodega.</p>
     </div>
     <div class="productos-rail">
       
@@ -355,7 +366,7 @@
         <a href="#cat-ensaladas" class="dfab-card prod-card prod-card--navy">
           <div class="prod-card-media"><video src="assets/video/ensaladas.mp4" poster="assets/video/ensaladas.jpg" data-autoplay muted loop playsinline preload="none" aria-hidden="true" class="media-cover"></video></div>
           <span class="prod-card-title">Ensaladas</span>
-          <span class="label-sm">Premium, clásicas y mini, listas para vitrina</span>
+          <span class="label-sm">En tres líneas: premium, clásica y mini</span>
         </a>
       
         <a href="#catalogo" class="dfab-card prod-card prod-card--white">
@@ -486,17 +497,82 @@
       </figure>
     </div>
     <div class="fabrica-copy">
-      <h2 class="fabrica-title">Cocina de verdad, a escala.</h2>
+      <h2 class="fabrica-title">La misma receta en el local 1 y en el 50.</h2>
       <p class="nosotros-p">Tomás lidera la cocina: cada receta nace en su mesa y pasa a planta con procesos certificados HACCP, para que llegue igual a cada local.</p>
       <p class="fabrica-quote">“Lo que no serviríamos en nuestra propia mesa, no sale de la planta.”</p>
-      <ul class="fabrica-facts">
-        <li class="fabrica-fact">Planta de 600 m²</li>
-        <li class="fabrica-fact">Certificación HACCP</li>
-        <li class="fabrica-fact">Despacho en la RM y la V Región</li>
-        <li class="fabrica-fact">Elaboración propia desde 2015</li>
-      </ul>
     </div>
   </section>
+
+  <section id="como-empezar" aria-labelledby="como-empezar-t" class="empezar">
+    <h2 id="como-empezar-t" class="pedir-title">Cómo empezamos a trabajar</h2>
+    <ol class="steps">
+      <li class="step">
+        <span class="empezar-num" aria-hidden="true">1</span>
+        <span class="step-title">Nos cuentas qué vendes</span>
+        <span class="step-text">Completa el formulario con tu tipo de negocio y los productos que te interesan.</span>
+      </li>
+      <li class="step">
+        <span class="empezar-num" aria-hidden="true">2</span>
+        <span class="step-title">Te enviamos la lista de precios</span>
+        <!-- PENDIENTE: agregar el plazo real de respuesta cuando Felipe lo confirme -->
+        <span class="step-text">Y una propuesta con los productos que mejor funcionan en tu canal.</span>
+      </li>
+      <li class="step">
+        <span class="empezar-num" aria-hidden="true">3</span>
+        <span class="step-title">Haces tu primer pedido</span>
+        <span class="step-text">Desde $80.000 + IVA. Las tres primeras facturas se pagan al contado; después evaluamos crédito a 7 días.</span>
+      </li>
+      <li class="step">
+        <span class="empezar-num" aria-hidden="true">4</span>
+        <span class="step-title">Llega a tu local</span>
+        <span class="step-text">Pide antes de las 14:00 y lo recibes según el calendario de despacho.</span>
+      </li>
+    </ol>
+    <div id="pedir" class="despacho">
+      <div class="despacho-copy">
+        <h3 class="despacho-title">Cuándo llega tu pedido</h3>
+        <p class="despacho-text">Despachamos en la Región Metropolitana y la V Región, para pedidos hechos antes de las 14:00.</p>
+        <p class="despacho-text">¿Ya eres cliente? Pide a <a href="mailto:pedidos@dfab.cl">pedidos@dfab.cl</a> antes de las 14:00.</p>
+      </div>
+      <table class="despacho-table">
+        <thead>
+          <tr>
+            <th scope="col" class="despacho-th">Si pides el</th>
+            <th scope="col" class="despacho-th">Recibes el</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="despacho-td">Lunes</td><td class="despacho-td">Miércoles</td></tr>
+          <tr><td class="despacho-td">Miércoles</td><td class="despacho-td">Viernes</td></tr>
+          <tr><td class="despacho-td-last">Jueves</td><td class="despacho-td-last">Lunes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <a href="#probemos" class="dfab-btn btn-marca">Cotizar para mi negocio</a>
+  </section>
+
+  <section id="preguntas" class="faq">
+    <h2 class="faq-title">Lo que nos preguntan</h2>
+    <div class="faq-list">
+      
+        <details class="dfab-faq faq-item">
+          <summary class="faq-q">¿Cuánto duran los productos?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-a">Lo refrigerado dura 4 días y lo congelado 12 meses, así que no necesitas pedir todos los días. Sándwiches, mini sándwiches y platos preparados vienen en ambos formatos.</p>
+        </details>
+      
+        <details class="dfab-faq faq-item">
+          <summary class="faq-q">¿Pueden hacer un producto con mi marca?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-a">Sí, para clientes con volumen. Desarrollamos la receta contigo y la producimos con tu marca.</p>
+        </details>
+      
+        <details class="dfab-faq faq-item">
+          <summary class="faq-q">¿Puedo probar antes de comprar?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-a">Sí. Cuéntanos en el formulario qué productos te interesan y coordinamos muestras.</p>
+        </details>
+      
+    </div>
+  </section>
+
 
   <section id="marca-propia" class="marca">
     <div class="marca-panel">
@@ -535,113 +611,10 @@
     </div>
   </section>
 
-  <section id="como-empezar" aria-labelledby="como-empezar-t" class="empezar">
-    <h2 id="como-empezar-t" class="pedir-title">Cómo empezamos a trabajar</h2>
-    <ol class="steps">
-      <li class="step">
-        <span class="empezar-num" aria-hidden="true">1</span>
-        <span class="step-title">Nos cuentas qué vendes</span>
-        <span class="step-text">Completa el formulario con tu tipo de negocio y los productos que te interesan.</span>
-      </li>
-      <li class="step">
-        <span class="empezar-num" aria-hidden="true">2</span>
-        <span class="step-title">Te enviamos la lista de precios</span>
-        <!-- PENDIENTE: agregar el plazo real de respuesta cuando Felipe lo confirme -->
-        <span class="step-text">Y una propuesta con los productos que mejor funcionan en tu canal.</span>
-      </li>
-      <li class="step">
-        <span class="empezar-num" aria-hidden="true">3</span>
-        <span class="step-title">Haces tu primer pedido</span>
-        <span class="step-text">Desde $80.000 + IVA. Las tres primeras facturas se pagan al contado.</span>
-      </li>
-      <li class="step">
-        <span class="empezar-num" aria-hidden="true">4</span>
-        <span class="step-title">Llega a tu local</span>
-        <span class="step-text">Pide antes de las 14:00 y lo recibes según el calendario de despacho.</span>
-      </li>
-    </ol>
-    <a href="#probemos" class="dfab-btn btn-marca">Cotizar para mi negocio</a>
-  </section>
-
-  <section id="pedir" class="pedir">
-    <h2 class="pedir-title">Pedir es fácil</h2>
-    <div class="pedir-grid">
-      <div class="pedir-item">
-        <span class="pedir-label">Pedido mínimo</span>
-        <span class="dfab-num pedir-value-num">$80.000 + IVA</span>
-      </div>
-      <div class="pedir-item-mail">
-        <span class="pedir-label">Escribe antes de las 14:00 a</span>
-        <a href="mailto:pedidos@dfab.cl" class="pedir-mail">pedidos@dfab.cl</a>
-      </div>
-      <div class="pedir-item">
-        <span class="pedir-label">Pago</span>
-        <span class="pedir-value">Contado, luego crédito</span>
-        <span class="pedir-note">Las 3 primeras facturas al contado. Después evaluamos crédito a 7 días.</span>
-      </div>
-    </div>
-    <div class="despacho">
-      <div class="despacho-copy">
-        <h3 class="despacho-title">Cuándo llega tu pedido</h3>
-        <p class="despacho-text">Despachamos en la Región Metropolitana y la V Región, para pedidos hechos antes de las 14:00.</p>
-      </div>
-      <table class="despacho-table">
-        <thead>
-          <tr>
-            <th scope="col" class="despacho-th">Si pides el</th>
-            <th scope="col" class="despacho-th">Recibes el</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td class="despacho-td">Lunes</td><td class="despacho-td">Miércoles</td></tr>
-          <tr><td class="despacho-td">Miércoles</td><td class="despacho-td">Viernes</td></tr>
-          <tr><td class="despacho-td-last">Jueves</td><td class="despacho-td-last">Lunes</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section id="preguntas" class="faq">
-    <h2 class="faq-title">Lo que nos preguntan</h2>
-    <div class="faq-list">
-      
-        <details class="dfab-faq faq-item">
-          <summary class="faq-q">¿Cuál es el pedido mínimo?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-a">$80.000 + IVA por pedido.</p>
-        </details>
-      
-        <details class="dfab-faq faq-item">
-          <summary class="faq-q">¿Cuándo llega mi pedido?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-a">Si pides antes de las 14:00: el lunes recibes el miércoles, el miércoles recibes el viernes y el jueves recibes el lunes. Despachamos en la Región Metropolitana y la V Región.</p>
-        </details>
-      
-        <details class="dfab-faq faq-item">
-          <summary class="faq-q">¿Cómo se paga?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-a">Las tres primeras facturas se pagan al contado. Después evaluamos crédito a 7 días.</p>
-        </details>
-      
-        <details class="dfab-faq faq-item">
-          <summary class="faq-q">¿Cuánto duran los productos?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-a">Lo refrigerado dura 4 días y lo congelado 12 meses, así que no necesitas pedir todos los días. Sándwiches, mini sándwiches y platos preparados vienen en ambos formatos.</p>
-        </details>
-      
-        <details class="dfab-faq faq-item">
-          <summary class="faq-q">¿Pueden hacer un producto con mi marca?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-a">Sí, para clientes con volumen. Desarrollamos la receta contigo y la producimos con tu marca.</p>
-        </details>
-      
-        <details class="dfab-faq faq-item">
-          <summary class="faq-q">¿Puedo probar antes de comprar?<span class="dfab-plus faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-a">Sí. Cuéntanos en el formulario qué productos te interesan y coordinamos muestras.</p>
-        </details>
-      
-    </div>
-  </section>
-
   <section id="probemos" class="contacto">
     <div class="contacto-panel">
       <div class="contacto-copy">
-        <h2 class="contacto-title">Conversemos</h2>
+        <h2 class="contacto-title">Pide tu lista de precios</h2>
         <p class="contacto-lead">Cuéntanos qué vendes y te enviamos la lista de precios y una propuesta para tu canal.</p>
         <!-- PENDIENTE: cambiar por el plazo real ("Te respondemos en X horas hábiles") cuando Felipe lo confirme -->
         <p class="contacto-reply">Te respondemos al correo o teléfono que nos dejes.</p>
@@ -689,7 +662,7 @@
         <div class="footer-col">
           <span class="footer-col-title">Ventas</span>
           <a href="mailto:fcarey@dfab.cl">fcarey@dfab.cl</a>
-          <a href="https://www.instagram.com/dfabfactory/">Instagram @dfabfactory</a>
+          <a href="https://www.instagram.com/dfabfactory/" target="_blank" rel="noopener">Instagram @dfabfactory</a>
         </div>
         <div class="footer-col">
           <span class="footer-col-title">Planta</span>

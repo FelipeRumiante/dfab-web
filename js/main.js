@@ -48,9 +48,17 @@
       if (j === i) play(v); else v.pause();
     });
   }
+  var pickSelect = document.querySelector('[data-pick-select]');
   pills.forEach(function (b) {
-    b.addEventListener('click', function () { pick(+b.dataset.pick); });
+    b.addEventListener('click', function () {
+      pick(+b.dataset.pick);
+      if (pickSelect) pickSelect.value = b.dataset.pick;
+    });
   });
+  // En móvil el mismo selector es un desplegable
+  if (pickSelect) {
+    pickSelect.addEventListener('change', function () { pick(+pickSelect.value); });
+  }
 
   // 4. Formulario: mientras no haya un servicio de envío, abre el correo
   //    del visitante con la solicitud lista para fcarey@dfab.cl.
