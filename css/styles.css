@@ -57,8 +57,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 @media (max-width: 760px){
   .dfab-sticker{display:none!important}
   header nav{display:none!important}
-  .dfab-chips{flex-wrap:nowrap!important;overflow-x:auto;margin:0 -20px;padding:4px 20px 8px!important;scrollbar-width:none}
-  .dfab-chips button{flex:0 0 auto}
+  .dfab-chips{gap:8px!important}
+  .dfab-chips button{flex:0 0 auto;padding:10px 16px!important;font-size:15px!important;min-height:44px!important}
   .dfab-row{grid-template-columns:64px minmax(0,1fr);gap:6px 16px;align-items:start}
   .dfab-row-head{display:none}
   .dfab-row .dfab-meta{grid-column:2}
@@ -1183,6 +1183,9 @@ a.text-muted {
   line-height: 1.5;
   color: var(--on-dark-2);
 }
+.proof-mobile {
+  display: none;
+}
 .hero-proof strong {
   font-weight: 600;
   color: var(--white);
@@ -1265,5 +1268,94 @@ a.wa-float:hover {
   .hero-actions a {
     flex: 1 1 auto;
     justify-content: center;
+  }
+}
+
+/* ============================================================
+   Revisión externa (15-12-2026)
+   ============================================================ */
+/* "Cómo empezamos": línea de tiempo con números, distinta a las otras listas */
+.empezar .steps {
+  position: relative;
+  gap: 56px 0;
+  padding-top: 0;
+}
+.empezar .step {
+  border-top: 2px solid var(--navy);
+  padding: 0 32px 0 0;
+  gap: 12px;
+}
+.empezar-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-top: -29px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 26px;
+  line-height: 1;
+}
+/* Correo como alternativa discreta, bajo el formulario */
+.form-alt {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.contacto-alt:not(:has(a:not([hidden]))) {
+  display: none;
+}
+/* Preguntas frecuentes: área de toque de 44 px */
+.faq-q {
+  min-height: 44px;
+  align-items: center;
+}
+@media (max-width: 760px) {
+  /* Tarjetas de producto más bajas: menos scroll, mismo contenido */
+  .prod-card {
+    height: 400px;
+  }
+  /* El sticker no cabe sin tapar el título: en móvil el dato va en la línea de prueba */
+  .proof-mobile {
+    display: inline;
+  }
+  /* Línea de tiempo vertical */
+  .empezar .steps {
+    gap: 0;
+    border-left: 2px solid var(--navy);
+    margin-left: 28px;
+  }
+  .empezar .step {
+    border-top: 0;
+    padding: 0 0 32px 44px;
+    position: relative;
+  }
+  .empezar .step:last-child {
+    padding-bottom: 0;
+  }
+  .empezar-num {
+    position: absolute;
+    left: -29px;
+    top: -4px;
+    margin-top: 0;
+    width: 52px;
+    height: 52px;
+    font-size: 24px;
+  }
+  .empezar .step-title {
+    padding-top: 8px;
+  }
+  /* Enlaces de texto con área de toque de 44 px */
+  .pedir-mail,
+  .dfab-foot a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
   }
 }

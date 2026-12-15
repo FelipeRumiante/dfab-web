@@ -61,6 +61,9 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Movimiento: solo la franja de productos y los videos. Nada de animaciones de entrada por sección.
 - Orden de secciones: inicio (video de gohan), franja, clientes (logos + datos de la planta), quiénes somos, para tu negocio (selector de 7 canales), lo que sale de la planta más el catálogo, la fábrica, tu marca, cómo empezamos a trabajar (4 pasos), pedir es fácil, preguntas frecuentes, conversemos y pie de página.
 - Inicio: línea "Fábrica de alimentos para negocios en Santiago" sobre el título y, bajo los botones, "Ya en vitrinas de Jumbo, Santa Isabel, Spid, Lider, Tottus y Oxxo", para que en la primera pantalla del celular se vea promesa, prueba y botón.
+- Lo que se ofrece a cambio de los datos es **la lista de precios y una propuesta para su canal**. Todos los botones dicen "Cotizar para mi negocio" (el del encabezado, solo "Cotizar"), salvo "Hablemos de tu marca". El correo va como alternativa discreta bajo el formulario, no encima.
+- Las tarjetas de "Lo que sale de la planta" llevan a su fila del catálogo (`#cat-gohan`, `#cat-mini-sandwich`…), no al formulario.
+- "Quiénes somos" ya no tiene la lista de 4 pasos (repetía los datos de la planta). "Cómo empezamos" es la única lista de pasos con números, en línea de tiempo.
 - Formulario: 4 campos obligatorios (nombre, empresa, correo o WhatsApp, tipo de negocio) y productos opcional. Mientras abra el correo del visitante, el aviso ofrece "Copiar solicitud" para quien usa correo web.
 - WhatsApp: el botón flotante y el de "Conversemos" ya están en el HTML, ocultos. Se activan escribiendo el número en `WHATSAPP` (bloque 5 de `js/main.js`).
 
@@ -70,6 +73,9 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Plazo real de respuesta a una cotización: va en "Conversemos" y en el paso 2 de "Cómo empezamos" (marcados con `PENDIENTE` en el HTML).
 - Testimonios o un caso real con permiso de publicarlo. No inventar; si no hay, la sección no va.
 - ¿Existe una política de reposición o garantía? Si existe, agregarla cerca del formulario.
+- Formato y unidades por caja de cada producto, para agregarlos al catálogo.
+- Un dato duro verificable bajo el título (ej.: locales que atienden hoy) si no hay testimonios.
+- Texto del canal Restaurantes ("Horas de cocina, resueltas") depende de lo que se decida sobre la masa de pizza.
 - Confirmar si "Masa de pizza" y "Pastelería, porción individual" siguen en la oferta (choca con "ya no fabrican pizzas ni postres individuales").
 - Dirección de la planta para el pie de página.
 - Confirmar que fcarey@dfab.cl va visible en el pie de página y que el nombre legal es "D’FAB Food Factory".
