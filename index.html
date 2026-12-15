@@ -38,14 +38,16 @@
       <div class="dfab-sticker hero-sticker">Sin colorantes ni saborizantes artificiales</div>
 
       <div class="hero-body">
+        <p class="hero-eyebrow">Fábrica de alimentos para negocios en Santiago</p>
         <h1 class="hero-title">Comida que<br>se vende sola.</h1>
         <div class="hero-row">
           <p class="hero-lead">Gohan, sándwiches, ensaladas y pastelería de cocineros, listos para tu negocio.</p>
           <div class="hero-actions">
-            <a href="#probemos" class="dfab-btn btn-hero">Cotizar</a>
+            <a href="#probemos" class="dfab-btn btn-hero">Cotizar para mi negocio</a>
             <a href="#que-vendes" class="dfab-btn btn-hero-ghost">Ver soluciones</a>
           </div>
         </div>
+        <p class="hero-proof">Ya en vitrinas de <strong>Jumbo, Santa Isabel, Spid, Lider, Tottus y Oxxo</strong>.</p>
       </div>
     </div>
   </section>
@@ -145,6 +147,12 @@
       
       <div class="logo-tile-more">Y muchos más</div>
     </div>
+    <ul aria-label="La planta" class="clientes-facts">
+      <li>Planta propia de 600 m²</li>
+      <li>Certificación HACCP</li>
+      <li>Elaboración propia desde 2015</li>
+      <li>Despacho en la RM y la V Región</li>
+    </ul>
   </section>
 
   <section id="nosotros" class="nosotros">
@@ -357,13 +365,13 @@
         <a href="#probemos" class="dfab-card prod-card prod-card--soft">
           <div class="prod-card-media"><video src="assets/video/mini-sandwich.mp4" poster="assets/video/mini-sandwich.jpg" data-autoplay muted loop playsinline preload="none" aria-hidden="true" class="media-cover"></video></div>
           <span class="prod-card-title">Mini sándwich</span>
-          <span class="label-sm">Pan de papa, listo en microondas</span>
+          <span class="label-sm">Pan de papa, listo en 3 minutos en microondas</span>
         </a>
       
         <a href="#probemos" class="dfab-card prod-card prod-card--navy">
           <div class="prod-card-media"><video src="assets/video/ensaladas.mp4" poster="assets/video/ensaladas.jpg" data-autoplay muted loop playsinline preload="none" aria-hidden="true" class="media-cover"></video></div>
           <span class="prod-card-title">Ensaladas</span>
-          <span class="label-sm">Premium, clásicas y mini</span>
+          <span class="label-sm">Premium, clásicas y mini, listas para vitrina</span>
         </a>
       
         <a href="#probemos" class="dfab-card prod-card prod-card--white">
@@ -543,6 +551,34 @@
     </div>
   </section>
 
+  <section id="como-empezar" aria-labelledby="como-empezar-t" class="empezar">
+    <h2 id="como-empezar-t" class="pedir-title">Cómo empezamos a trabajar</h2>
+    <ol class="steps">
+      <li class="step">
+        <span class="pedir-label">Paso 1</span>
+        <span class="step-title">Nos cuentas qué vendes</span>
+        <span class="step-text">Completa el formulario con tu tipo de negocio y los productos que te interesan.</span>
+      </li>
+      <li class="step">
+        <span class="pedir-label">Paso 2</span>
+        <span class="step-title">Te enviamos una propuesta</span>
+        <!-- PENDIENTE: agregar el plazo real de respuesta cuando Felipe lo confirme -->
+        <span class="step-text">Con los productos y precios que mejor funcionan en tu canal.</span>
+      </li>
+      <li class="step">
+        <span class="pedir-label">Paso 3</span>
+        <span class="step-title">Haces tu primer pedido</span>
+        <span class="step-text">Desde $80.000 + IVA. Las tres primeras facturas se pagan al contado.</span>
+      </li>
+      <li class="step">
+        <span class="pedir-label">Paso 4</span>
+        <span class="step-title">Llega a tu local</span>
+        <span class="step-text">Pide antes de las 14:00 y lo recibes según el calendario de despacho.</span>
+      </li>
+    </ol>
+    <a href="#probemos" class="dfab-btn btn-marca">Cotizar para mi negocio</a>
+  </section>
+
   <section id="pedir" class="pedir">
     <h2 class="pedir-title">Pedir es fácil</h2>
     <div class="pedir-grid">
@@ -623,14 +659,20 @@
       <div class="contacto-copy">
         <h2 class="contacto-title">Conversemos</h2>
         <p class="contacto-lead">Cuéntanos qué vendes y te enviamos una propuesta para tu negocio.</p>
-        <a href="mailto:fcarey@dfab.cl" class="dfab-btn btn-mail">Escríbenos un correo</a>
+        <!-- PENDIENTE: cambiar por el plazo real ("Te respondemos en X horas hábiles") cuando Felipe lo confirme -->
+        <p class="contacto-reply">Te respondemos al correo o teléfono que nos dejes.</p>
+        <div class="contacto-alt">
+          <a href="mailto:fcarey@dfab.cl" class="dfab-btn btn-mail">Escríbenos un correo</a>
+          <a id="wa-contacto" href="#" hidden class="dfab-btn btn-mail">Escríbenos por WhatsApp</a>
+        </div>
       </div>
       <form id="form-cotizar" class="form">
-        <label class="form-label">Nombre<input class="dfab-field form-input" type="text" name="nombre" autocomplete="name"></label>
-        <label class="form-label">Empresa<input class="dfab-field form-input" type="text" name="empresa" autocomplete="organization"></label>
-        <label class="form-label">Correo o teléfono<input class="dfab-field form-input" type="text" name="contacto" autocomplete="email"></label>
+        <label class="form-label">Nombre<input class="dfab-field form-input" type="text" name="nombre" autocomplete="name" required></label>
+        <label class="form-label">Empresa<input class="dfab-field form-input" type="text" name="empresa" autocomplete="organization" required></label>
+        <label class="form-label">Correo o WhatsApp<input class="dfab-field form-input" type="text" name="contacto" autocomplete="email" required></label>
         <label class="form-label">Tipo de negocio
-          <select class="dfab-field form-select" name="tipo">
+          <select class="dfab-field form-select" name="tipo" required>
+            <option value="" disabled selected>Elige una opción</option>
             <option>Cafetería</option>
             <option>Supermercado o retail</option>
             <option>Cadena</option>
@@ -641,9 +683,12 @@
             <option>Desarrollo de marca propia</option>
           </select>
         </label>
-        <label class="form-label-full">¿Qué productos te interesan?<textarea class="dfab-field form-textarea" name="productos" rows="3" placeholder="Ej.: gohan y ensaladas para 2 locales, unas 40 unidades al día"></textarea></label>
-        <button type="submit" class="dfab-btn btn-submit">Enviar solicitud</button>
-        <p id="form-note" role="status" hidden class="form-note">Se abrirá tu correo con la solicitud lista para enviar. Si no se abre, escríbenos a <a href="mailto:fcarey@dfab.cl">fcarey@dfab.cl</a>.</p>
+        <label class="form-label-full">¿Qué productos te interesan? <span class="form-optional">(opcional)</span><textarea class="dfab-field form-textarea" name="productos" rows="3" placeholder="Ej.: gohan y ensaladas para 2 locales, unas 40 unidades al día"></textarea></label>
+        <button type="submit" class="dfab-btn btn-submit">Enviar solicitud de cotización</button>
+        <div id="form-note" role="status" hidden class="form-note">
+          <p class="form-note-text">Se abrió tu correo con la solicitud lista para enviar. Si no se abrió, copia la solicitud y mándala a <a href="mailto:fcarey@dfab.cl">fcarey@dfab.cl</a>.</p>
+          <button type="button" id="form-copy" class="form-copy">Copiar solicitud</button>
+        </div>
       </form>
     </div>
   </section>
@@ -675,6 +720,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- Botón flotante de WhatsApp: aparece solo cuando se configura el número en js/main.js -->
+  <a id="wa-float" href="#" hidden class="wa-float" aria-label="Escríbenos por WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+    <span>WhatsApp</span>
+  </a>
 
 </div>
 

@@ -834,7 +834,8 @@ a.btn-marca {
   display: inline-flex;
   align-items: center;
 }
-.pedir {
+.pedir,
+.empezar {
   max-width: 1320px;
   margin: 0 auto;
   padding: var(--section-gap) 20px 0;
@@ -1161,4 +1162,108 @@ a.text-muted {
   gap: 12px;
   font-size: 14px;
   color: var(--ink-2);
+}
+
+/* ============================================================
+   Mejoras de conversión (15-12-2026)
+   ============================================================ */
+/* Inicio: qué es D'FAB y prueba en la primera pantalla */
+.hero-eyebrow {
+  margin: 0 0 -16px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--on-dark);
+}
+.hero-proof {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--on-dark-2);
+}
+.hero-proof strong {
+  font-weight: 600;
+  color: var(--white);
+}
+/* Clientes: datos de la planta junto a los logos */
+.clientes-facts {
+  list-style: none;
+  margin: 0;
+  padding: 20px 0 0;
+  border-top: 2px solid var(--navy);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  font-weight: 700;
+  font-size: 16px;
+}
+/* Contacto: qué pasa después y alternativas */
+.contacto-reply {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.contacto-alt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.form-optional {
+  font-weight: 400;
+  color: var(--ink-2);
+}
+.form-note-text {
+  margin: 0 0 10px;
+}
+.form-copy {
+  background: transparent;
+  color: var(--navy);
+  border: 2px solid var(--navy);
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 10px 18px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.form-copy:hover {
+  background: var(--blue-soft);
+}
+/* WhatsApp flotante (oculto hasta configurar el número) */
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 2px solid var(--navy);
+  background: var(--navy);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  box-shadow: 0 10px 30px -12px rgba(11,31,58,0.6);
+}
+a.wa-float:hover {
+  color: var(--white);
+  background: var(--blue);
+}
+@media (max-width: 760px) {
+  .btn-submit {
+    justify-self: stretch;
+  }
+  .hero-actions a {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
 }
