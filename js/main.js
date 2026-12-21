@@ -82,7 +82,7 @@
       ].join('\n');
       var subject = 'Solicitud de cotización' + (d.get('empresa') ? ' – ' + d.get('empresa') : '');
       lastRequest = subject + '\n\n' + body;
-      window.location.href = 'mailto:fcarey@dfab.cl?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      window.location.href = 'mailto:pedidos@dfab.cl?bcc=fcarey@dfab.cl&subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       var note = document.getElementById('form-note');
       if (note) note.hidden = false;
     });

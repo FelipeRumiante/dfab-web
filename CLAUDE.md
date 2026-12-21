@@ -67,7 +67,7 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Lo que se ofrece a cambio de los datos es **la lista de precios y una propuesta para su canal**. Todos los botones dicen "Cotizar para mi negocio" (el del encabezado, solo "Cotizar"), salvo "Hablemos de tu marca". El correo va como alternativa discreta bajo el formulario, no encima.
 - Las tarjetas de "Lo que sale de la planta" llevan a su fila del catálogo (`#cat-gohan`, `#cat-mini-sandwich`…), no al formulario.
 - "Quiénes somos" ya no tiene la lista de 4 pasos (repetía los datos de la planta). "Cómo empezamos" es la única lista de pasos con números, en línea de tiempo.
-- Formulario: 4 campos obligatorios (nombre, empresa, correo o WhatsApp, tipo de negocio) y productos opcional. Mientras abra el correo del visitante, el aviso ofrece "Copiar solicitud" para quien usa correo web.
+- Formulario: llega a pedidos@dfab.cl con copia oculta a fcarey@dfab.cl (hoy vía mailto; al elegir servicio de envío, mantener ese destino). 4 campos obligatorios (nombre, empresa, correo o WhatsApp, tipo de negocio) y productos opcional. Mientras abra el correo del visitante, el aviso ofrece "Copiar solicitud" para quien usa correo web.
 - WhatsApp: el botón flotante y el de "Conversemos" ya están en el HTML, ocultos. Se activan escribiendo el número en `WHATSAPP` (bloque 5 de `js/main.js`).
 
 ## Pendientes
