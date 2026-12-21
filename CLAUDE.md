@@ -16,7 +16,7 @@ assets/logos/           logos de clientes
 diseno-fuente.dc.html   fuente del diseño original en Claude (referencia de textos y datos)
 ```
 
-- Se publica con GitHub Pages desde `main`: https://feliperumiante.github.io/dfab-web/
+- Se publica con GitHub Pages desde `main` en **https://www.dfab.cl/** (archivo `CNAME`; DNS en Cloudflare: `www` CNAME a feliperumiante.github.io y 4 registros A de GitHub en el dominio raíz, nube gris). Reemplazó la tienda Shopify que estaba en dfab.cl (decisión de Felipe, 21-12-2026). Los correos (MX de Microsoft 365) no se tocan.
 - Los colores, fuentes, tamaños de título y el espacio entre secciones están como variables en `css/styles.css` (`--navy`, `--blue`, `--pink`, `--h2`, `--section-gap`, etc.).
 - Todos los estilos viven en `css/styles.css`; `index.html` no tiene `style=""`. Las clases de cada elemento llevan el nombre de su sección (`hero-title`, `catalogo-row`, `faq-q`, `footer-col`…) y van al final del archivo, en el orden en que aparecen en la página. Las variantes comparten base: `prod-card` + `prod-card--blue/soft/navy/white`, y `pill` + `pill--on`.
 - Las clases que fijan el color de un enlace se escriben como `a.clase` para que `a:hover` no les cambie el color (así se comportaban cuando eran estilos en línea).
