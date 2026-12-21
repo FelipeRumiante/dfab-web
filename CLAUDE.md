@@ -70,17 +70,20 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Formulario: se envía con **Web3Forms** (plan gratis, 250 solicitudes al mes) y llega **solo a pedidos@dfab.cl** (decisión de Felipe, 21-12-2026). La clave va en `WEB3FORMS_KEY` de `js/main.js`; si se vacía, el formulario vuelve a abrir el correo del visitante como plan B. La clave se pidió con pedidos@dfab.cl (21-12-2026). 4 campos obligatorios (nombre, empresa, correo o WhatsApp, tipo de negocio) y productos opcional. Mientras abra el correo del visitante, el aviso ofrece "Copiar solicitud" para quien usa correo web.
 - WhatsApp: el botón flotante y el de "Conversemos" ya están en el HTML, ocultos. Se activan escribiendo el número en `WHATSAPP` (bloque 5 de `js/main.js`).
 
+## Decisiones del 21-12-2026
+
+- WhatsApp: +56 9 8968 7503 (en `WHATSAPP`, `js/main.js`). Activa el botón flotante y el de junto al formulario.
+- Sin testimonios ni dato duro bajo el título: no se agregan.
+- Plazo de respuesta: "Te responderemos a la brevedad" (sin horas).
+- Tiempos de pastelería y ramen: se dejan "en minutos".
+- Masa de pizza sí va.
+- Panel de almacenes: foto de las cajas de Japan Tasty Ramen (`assets/img/ramen-congelado.png`, 399×501 px; conviene una de más resolución).
+
 ## Pendientes
 
 
-- Número de WhatsApp Business (hay que contratarlo). Cuando exista, ponerlo en `WHATSAPP` en `js/main.js`; los botones ya están hechos.
-- Plazo real de respuesta a una cotización: va en "Conversemos" y en el paso 2 de "Cómo empezamos" (marcados con `PENDIENTE` en el HTML).
-- Testimonios o un caso real con permiso de publicarlo. No inventar; si no hay, la sección no va.
 - ¿Existe una política de reposición o garantía? Si existe, agregarla cerca del formulario.
 - Formato y unidades por caja de cada producto, para agregarlos al catálogo.
-- Un dato duro verificable bajo el título (ej.: locales que atienden hoy) si no hay testimonios.
-- Texto del canal Restaurantes ("Horas de cocina, resueltas") depende de lo que se decida sobre la masa de pizza.
-- Confirmar si "Masa de pizza" y "Pastelería, porción individual" siguen en la oferta (choca con "ya no fabrican pizzas ni postres individuales").
 - Dirección de la planta para el pie de página.
 - Confirmar que fcarey@dfab.cl va visible en el pie de página y que el nombre legal es "D’FAB Food Factory".
 - Respuesta automática al formulario (idea a futuro). La IA no debe cotizar precios ni comprometer nada.

@@ -149,7 +149,7 @@
 
   // 5. WhatsApp: escribe aquí el número de WhatsApp Business, solo dígitos
   //    con código de país (ej.: '56912345678'). Vacío = botones ocultos.
-  var WHATSAPP = '';
+  var WHATSAPP = '56989687503';
   if (WHATSAPP) {
     var waText = encodeURIComponent('Hola, quiero cotizar productos de D’FAB para mi negocio.');
     ['wa-float', 'wa-contacto'].forEach(function (id) {
