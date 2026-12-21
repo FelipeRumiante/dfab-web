@@ -1343,3 +1343,20 @@ a.wa-float:hover {
   opacity: 0.6;
   cursor: progress;
 }
+
+/* WhatsApp flotante: botón redondo verde, como el ícono de WhatsApp */
+.wa-float {
+  width: 60px;
+  height: 60px;
+  min-height: 0;
+  padding: 0;
+  justify-content: center;
+  border: 0;
+  background: #25D366;
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.45);
+}
+a.wa-float:hover {
+  background: #1EBE5A;
+  color: #FFFFFF;
+}
