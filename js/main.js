@@ -160,5 +160,16 @@
       a.rel = 'noopener';
       a.hidden = false;
     });
+    // El flotante no compite con el botón principal del inicio:
+    // se muestra cuando el inicio sale de la pantalla.
+    var waFloat = document.getElementById('wa-float');
+    var hero = document.getElementById('inicio');
+    if (waFloat && hero && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        waFloat.classList.toggle('wa-float--on', !entries[0].isIntersecting);
+      }, { rootMargin: '-60% 0px 0px 0px' }).observe(hero);
+    } else if (waFloat) {
+      waFloat.classList.add('wa-float--on');
+    }
   }
 })();

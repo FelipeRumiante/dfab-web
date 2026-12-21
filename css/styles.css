@@ -1360,3 +1360,8 @@ a.wa-float:hover {
   background: #1EBE5A;
   color: #FFFFFF;
 }
+
+/* WhatsApp flotante oculto mientras se ve el inicio */
+.wa-float:not(.wa-float--on) {
+  visibility: hidden;
+}
