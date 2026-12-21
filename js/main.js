@@ -65,7 +65,7 @@
   //    correo; no es secreta (va en el código por diseño del servicio).
   //    Sin clave, o si el envío falla, queda el plan B: abrir el correo del
   //    visitante o copiar la solicitud para mandarla a mano.
-  var WEB3FORMS_KEY = '';
+  var WEB3FORMS_KEY = '5679691d-3f33-496c-b65a-3d952c39cc3c';
   var form = document.getElementById('form-cotizar');
   var lastRequest = '';
   var note = document.getElementById('form-note');
