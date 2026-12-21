@@ -77,7 +77,7 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Plazo de respuesta: "Te responderemos a la brevedad" (sin horas).
 - Tiempos de pastelería y ramen: se dejan "en minutos".
 - Masa de pizza sí va.
-- Panel de almacenes: foto de las cajas de Japan Tasty Ramen (`assets/img/ramen-congelado.png`, 399×501 px; conviene una de más resolución).
+- Panel de almacenes: video de brownie (se probó la foto de las cajas de ramen y Felipe prefirió el video).
 
 ## Pendientes
 
