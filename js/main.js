@@ -60,21 +60,34 @@
     pickSelect.addEventListener('change', function () { pick(+pickSelect.value); });
   }
 
-  // 4. Formulario: mientras no haya un servicio de envío, abre el correo
-  //    del visitante con la solicitud lista para fcarey@dfab.cl.
-  //    Cuando se elija el servicio (hosting o formulario), reemplazar este bloque.
-  //    Si el visitante usa correo web (Gmail en el navegador) y no se abre
-  //    nada, el aviso le ofrece copiar la solicitud para mandarla a mano.
+  // 4. Formulario: se envía con Web3Forms (web3forms.com) y llega solo a
+  //    pedidos@dfab.cl. La clave de acceso se pide en web3forms.com con ese
+  //    correo; no es secreta (va en el código por diseño del servicio).
+  //    Sin clave, o si el envío falla, queda el plan B: abrir el correo del
+  //    visitante o copiar la solicitud para mandarla a mano.
+  var WEB3FORMS_KEY = '';
   var form = document.getElementById('form-cotizar');
   var lastRequest = '';
+  var note = document.getElementById('form-note');
+  var noteText = document.getElementById('form-note-text');
+  var MAIL = '<a href="mailto:pedidos@dfab.cl">pedidos@dfab.cl</a>';
+  function showNote(html, withCopy) {
+    if (!note) return;
+    noteText.innerHTML = html;
+    var c = document.getElementById('form-copy');
+    if (c) { c.hidden = !withCopy; c.textContent = 'Copiar solicitud'; }
+    note.hidden = false;
+  }
   if (form) {
+    var submitBtn = form.querySelector('[type="submit"]');
+    var submitLabel = submitBtn ? submitBtn.textContent : '';
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var d = new FormData(form);
       var body = [
         'Nombre: ' + (d.get('nombre') || ''),
         'Empresa: ' + (d.get('empresa') || ''),
-        'Correo o teléfono: ' + (d.get('contacto') || ''),
+        'Correo o WhatsApp: ' + (d.get('contacto') || ''),
         'Tipo de negocio: ' + (d.get('tipo') || ''),
         '',
         'Productos de interés:',
@@ -82,9 +95,41 @@
       ].join('\n');
       var subject = 'Solicitud de cotización' + (d.get('empresa') ? ' – ' + d.get('empresa') : '');
       lastRequest = subject + '\n\n' + body;
-      window.location.href = 'mailto:pedidos@dfab.cl?bcc=fcarey@dfab.cl&subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      var note = document.getElementById('form-note');
-      if (note) note.hidden = false;
+
+      if (!WEB3FORMS_KEY) {
+        window.location.href = 'mailto:pedidos@dfab.cl?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        showNote('Se abrió tu correo con la solicitud lista para enviar. Si no se abrió, copia la solicitud y mándala a ' + MAIL + '.', true);
+        return;
+      }
+
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Enviando…'; }
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: subject,
+          from_name: 'Sitio web D’FAB',
+          'Nombre': d.get('nombre') || '',
+          'Empresa': d.get('empresa') || '',
+          'Correo o WhatsApp': d.get('contacto') || '',
+          'Tipo de negocio': d.get('tipo') || '',
+          'Productos de interés': d.get('productos') || '',
+          botcheck: d.get('botcheck') ? true : ''
+        })
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (res) {
+          if (!res || !res.success) throw new Error('envío rechazado');
+          form.reset();
+          showNote('<strong>Listo, recibimos tu solicitud.</strong> Te enviaremos la lista de precios al correo o WhatsApp que nos dejaste.', false);
+        })
+        .catch(function () {
+          showNote('No pudimos enviar tu solicitud. Copia la solicitud y mándala a ' + MAIL + '.', true);
+        })
+        .then(function () {
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = submitLabel; }
+        });
     });
   }
   var copyBtn = document.getElementById('form-copy');

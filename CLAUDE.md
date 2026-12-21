@@ -67,10 +67,11 @@ Compradores B2B: retail y supermercados, cadenas, cafeterías, almacenes y distr
 - Lo que se ofrece a cambio de los datos es **la lista de precios y una propuesta para su canal**. Todos los botones dicen "Cotizar para mi negocio" (el del encabezado, solo "Cotizar"), salvo "Hablemos de tu marca". El correo va como alternativa discreta bajo el formulario, no encima.
 - Las tarjetas de "Lo que sale de la planta" llevan a su fila del catálogo (`#cat-gohan`, `#cat-mini-sandwich`…), no al formulario.
 - "Quiénes somos" ya no tiene la lista de 4 pasos (repetía los datos de la planta). "Cómo empezamos" es la única lista de pasos con números, en línea de tiempo.
-- Formulario: llega a pedidos@dfab.cl con copia oculta a fcarey@dfab.cl (hoy vía mailto; al elegir servicio de envío, mantener ese destino). 4 campos obligatorios (nombre, empresa, correo o WhatsApp, tipo de negocio) y productos opcional. Mientras abra el correo del visitante, el aviso ofrece "Copiar solicitud" para quien usa correo web.
+- Formulario: se envía con **Web3Forms** (plan gratis, 250 solicitudes al mes) y llega **solo a pedidos@dfab.cl** (decisión de Felipe, 21-12-2026). La clave va en `WEB3FORMS_KEY` de `js/main.js`; mientras esté vacía, el formulario abre el correo del visitante como plan B. 4 campos obligatorios (nombre, empresa, correo o WhatsApp, tipo de negocio) y productos opcional. Mientras abra el correo del visitante, el aviso ofrece "Copiar solicitud" para quien usa correo web.
 - WhatsApp: el botón flotante y el de "Conversemos" ya están en el HTML, ocultos. Se activan escribiendo el número en `WHATSAPP` (bloque 5 de `js/main.js`).
 
 ## Pendientes
+- Pedir la clave de Web3Forms en web3forms.com con pedidos@dfab.cl y ponerla en `WEB3FORMS_KEY` (`js/main.js`).
 
 - Número de WhatsApp Business (hay que contratarlo). Cuando exista, ponerlo en `WHATSAPP` en `js/main.js`; los botones ya están hechos.
 - Plazo real de respuesta a una cotización: va en "Conversemos" y en el paso 2 de "Cómo empezamos" (marcados con `PENDIENTE` en el HTML).
